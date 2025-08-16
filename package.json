@@ -1,0 +1,19 @@
+{
+    "name": "neha_task_manager",
+    "version": "1.0.0",
+    "description": "Basic to-do/task management backend with recursive sub-tasks and role-based project sharing",
+    "main": "server.js",
+    "type": "module",
+    "scripts": {
+      "start": "node server.js"
+    },
+    "dependencies": {
+      "better-sqlite3": "^9.6.0",
+      "body-parser": "^1.20.3",
+      "cors": "^2.8.5",
+      "express": "^4.19.2",
+      "morgan": "^1.10.0",
+      "uuid": "^9.0.1"
+    }
+  }
+  
